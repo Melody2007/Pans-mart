@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* DESIGN.md Colour Tokens */
+    /* bg: #FDFBF5 */
+    --background: 45 67% 98%;
+    /* text: #2A0F19 */
+    --foreground: 338 47% 11%;
+
+    /* surface: #FFFFFF */
+    --card: 0 0% 100%;
+    --card-foreground: 338 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 338 47% 11%;
+
+    /* primary: #660D2E */
+    --primary: 338 77% 23%;
+    --primary-foreground: 0 0% 100%;
+
+    /* cta mapped to primary #660D2E per DESIGN.md */
+    --cta: 338 77% 23%;
+    --cta-foreground: 0 0% 100%;
+
+    /* Soft surfaces & muted text (#5E4A52) */
+    --secondary: 340 38% 94%;
+    --secondary-foreground: 338 47% 11%;
+    --muted: 340 26% 94%;
+    --muted-foreground: 336 12% 33%;
+    --accent: 340 38% 94%;
+    --accent-foreground: 338 47% 11%;
+
+    /* Semantic tokens */
+    --success: 125 55% 24%;
+    --success-foreground: 0 0% 100%;
+    --warning: 36 100% 24%;
+    --warning-foreground: 0 0% 100%;
+    --verified: 338 77% 23%;
+    --verified-foreground: 0 0% 100%;
+    /* danger: #B3261E */
+    --destructive: 3 71% 41%;
+    --destructive-foreground: 0 0% 100%;
+
+    --logo-tile: 45 67% 98%;
+
+    /* border: #D9C9CF, field-border: #B9A5AD */
+    --border: 338 18% 82%;
+    --input: 336 12% 69%;
+    --ring: 338 77% 23%;
+    --radius: 1rem;
+
+    /* Explicit DESIGN.md hex custom properties */
+    --pm-primary: #660D2E;
+    --pm-bg: #FDFBF5;
+    --pm-surface: #FFFFFF;
+    --pm-text: #2A0F19;
+    --pm-text-muted: #5E4A52;
+    --pm-caption: #6B5A60;
+    --pm-border: #D9C9CF;
+    --pm-field-border: #B9A5AD;
+    --pm-divider: #E4D6DB;
+    --pm-card-border: #EFE3E7;
+    --pm-badge: #C62828;
+    --pm-danger: #B3261E;
+    --pm-tint-pink: #F6E7EC;
+    --pm-tint-amber: #FFF1D9;
+    --pm-tint-lilac: #E8E4FA;
+    --pm-tint-mint: #E3F1E6;
+    --pm-banner-cream: #FBF1DD;
+    --pm-status-success-bg: #DDF1E3;
+    --pm-status-success-text: #1B5E20;
+    --pm-status-pending-bg: #FFE9BF;
+    --pm-status-pending-text: #7A4A00;
+    --pm-unread-row: #FBF1F4;
+    --pm-switch-off: #8C7A82;
+  }
+
+  .dark {
+    /* Calm clinical dark canvas */
+    --background: 220 18% 9%;
+    --foreground: 36 20% 94%;
+
+    /* Surfaces */
+    --card: 220 16% 12%;
+    --card-foreground: 36 20% 94%;
+    --popover: 220 16% 12%;
+    --popover-foreground: 36 20% 94%;
+
+    /* Burgundy accent readable on dark canvas */
+    --primary: 348 64% 66%;
+    --primary-foreground: 220 18% 9%;
+
+    /* Coral CTA remains warm and unmistakable */
+    --cta: 12 78% 58%;
+    --cta-foreground: 0 0% 100%;
+
+    /* Clinical dark greys */
+    --secondary: 220 14% 16%;
+    --secondary-foreground: 36 18% 90%;
+    --muted: 220 14% 16%;
+    --muted-foreground: 220 10% 64%;
+    --accent: 220 14% 18%;
+    --accent-foreground: 36 20% 94%;
+
+    /* Semantic tokens */
+    --success: 152 55% 42%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 90% 50%;
+    --warning-foreground: 20 14% 10%;
+    --verified: 176 62% 42%;
+    --verified-foreground: 0 0% 100%;
+    --destructive: 0 68% 56%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Fixed light tile behind logo stays light in dark mode */
+    --logo-tile: 40 33% 96%;
+
+    --border: 220 14% 20%;
+    --input: 220 14% 20%;
+    --ring: 348 64% 66%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight;
+  }
+}
